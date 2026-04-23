@@ -1,0 +1,8 @@
+# Update ClamAV signatures
+freshclam
+
+# Scan a single file
+clamscan --infected sample.exe
+
+# Scan entire folder with YARA + ClamAV
+clamscan -r --infected .

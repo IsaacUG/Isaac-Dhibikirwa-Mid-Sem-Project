@@ -1,0 +1,29 @@
+MID-SEMESTER MALWARE ANALYSIS PROJECT - SETUP (Isaac Dhibikirwa   2500726392  2025/HD05/26392U)
+
+1. Create an isolated VM:
+   - VirtualBox + Windows 10 64-bit guest
+   - NO network bridge (use NAT or Host-Only)
+   - Snapshot before any malware run
+
+2. Install these tools (all free/open-source):
+   - YARA: https://github.com/VirusTotal/yara/releases
+   - yara-python: pip install yara-python
+   - ClamAV: https://www.clamav.net/ (or sudo apt install clamav on Linux host)
+   - Ghidra: https://ghidra-sre.org/
+   - CFF Explorer / PE-bear: https://ntcore.com/?page_id=388
+   - Process Monitor + Process Explorer: Microsoft Sysinternals
+   - Wireshark
+   - Cuckoo Sandbox (optional, advanced)
+
+3. Download your own samples:
+   - Go to https://bazaar.abuse.ch/
+   - Search "Trojan-Downloader" and "Ransomware"
+   - Download 2-3 fresh samples (NEVER run outside VM)
+
+4. Place all files in one folder: C:\MalwareAnalysis\
+
+Run the project in this order:
+   1. setup_instructions.txt (this file)
+   2. yara_rules.yar
+   3. scan_script.py
+   4. Full report (after running)
